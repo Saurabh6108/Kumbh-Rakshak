@@ -1,9 +1,11 @@
-fastapi
-uvicorn
-python-multipart
+opencv-python-headless
 deepface
 supabase
 python-dotenv
-pandas
-opencv-python
+tf-keras
+numpy
+watchdog
+fastapi
+uvicorn
+python-multipart
 tf-keras
